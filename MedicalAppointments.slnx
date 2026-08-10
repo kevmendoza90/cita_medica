@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MedicalAppointments.Api/MedicalAppointments.Api.csproj" />
+    <Project Path="src/MedicalAppointments.Core/MedicalAppointments.Core.csproj" />
+    <Project Path="src/MedicalAppointments.Domain/MedicalAppointments.Domain.csproj" />
+    <Project Path="src/MedicalAppointments.Persistence/MedicalAppointments.Persistence.csproj" />
+  </Folder>
+</Solution>
